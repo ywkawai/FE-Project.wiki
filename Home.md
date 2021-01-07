@@ -9,5 +9,5 @@ Welcome to the FE-Project wiki!
 
 ## Baroclinic instability simulation with 3D nonhydrostatic atmospheric model which is proposed by Ullrich et al. (2015). 
  
-![temporal series of Ps, T and horizontal winds](gallery/atm_nonhydro3d/baroc_wave/baroc_wave.gif "result")
+![temporal series of Ps, T and horizontal winds](gallery/atm_nonhydro3d/baroc_wave/BarocWave.gif "result")
 
